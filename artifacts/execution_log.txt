@@ -1,0 +1,27 @@
+========================================
+     CUDA Parallel Vector Scaling       
+========================================
+Array Size     : 1000000 elements
+Block Size     : 256 threads
+Scale Factor   : 2.5
+Kernel Time    : 0 ms
+Verification   : FAILED
+========================================
+========================================
+     CUDA Parallel Vector Scaling       
+========================================
+Array Size     : 5000000 elements
+Block Size     : 512 threads
+Scale Factor   : 3
+Kernel Time    : 0 ms
+Verification   : FAILED
+========================================
+========================================
+     CUDA Parallel Vector Scaling       
+========================================
+Array Size     : 10000000 elements
+Block Size     : 1024 threads
+Scale Factor   : 4.2
+Kernel Time    : 0 ms
+Verification   : FAILED
+========================================
